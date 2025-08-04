@@ -1,0 +1,36 @@
+h1{
+    color: black;
+}
+a{
+    color: black !important;
+    text-decoration: none;
+}
+.heading{
+    text-align: center;
+}
+.margin-bottom-15{
+    margin-bottom: 15px;
+}
+
+.question-list{
+    border: 1px solid black;
+    padding: 15px;
+    margin: 15px;
+    height: 55px;
+    line-height: 20px;
+    text-align: start;
+    border-radius: 5px;
+    overflow: hidden;
+}
+.question-list a{
+    font-size: 18px;
+}
+.answer-wrapper{
+    border-bottom: 1px solid black;
+    margin-bottom: 10px;
+    padding: 5px;
+}
+
+.categoryname{
+    color: brown;
+}
